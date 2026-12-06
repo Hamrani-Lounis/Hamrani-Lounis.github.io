@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lounis Hamrani — Développeur logiciel & web (BUT Informatique)</title>
+<title>Lounis Hamrani · Développeur logiciel & web (BUT Informatique)</title>
 <meta name="description" content="Portfolio de Lounis Hamrani, étudiant en BUT Informatique (RACD) à l'IUT de Metz. Recherche de stage de 8 semaines en développement logiciel / web au Luxembourg, du 12 avril au 4 juin 2027.">
 <meta name="author" content="Lounis Hamrani">
-<meta property="og:title" content="Lounis Hamrani — Développeur logiciel & web">
+<meta property="og:title" content="Lounis Hamrani · Développeur logiciel & web">
 <meta property="og:description" content="Étudiant en BUT Informatique (RACD) · Stage de 8 semaines (12 avril – 4 juin 2027) · Luxembourg / Metz">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hamrani-lounis.github.io/">
@@ -247,6 +247,10 @@
     color: var(--accent); text-transform: uppercase; letter-spacing: .06em;
   }
 
+  .skill-group .sub-h { margin: 20px 0 12px; color: var(--muted); }
+  .tag.learning { border-style: dashed; color: var(--muted); background: transparent; }
+  .repo-link.muted { color: var(--muted); }
+
   /* ---------- Parcours ---------- */
   .timeline { list-style: none; margin: 0; padding: 0; max-width: 760px; }
   .timeline li {
@@ -353,9 +357,9 @@
       <p class="role">Étudiant en BUT Informatique (RACD) · Futur stagiaire en développement logiciel &amp; web</p>
 
       <p class="pitch">
-        J'écris du code que je peux justifier ligne par ligne : <strong>typage strict</strong> en TypeScript,
-        <strong>mémoire maîtrisée</strong> en C, <strong>schémas relationnels contraints</strong> en SQL.
-        De la modélisation des données jusqu'à l'interface, je travaille chaque étape du cycle de développement avec la même rigueur.
+        Je conçois des applications web structurées, de la <strong>modélisation des données</strong> jusqu'à
+        l'<strong>interface</strong>, avec un code <strong>typé strictement</strong> et versionné sous Git.
+        En équipe de 3, j'ai été chef de projet pendant 3 semaines sur une application de vote en ligne.
       </p>
 
       <div class="actions">
@@ -376,28 +380,49 @@
   <!-- ===================== PROJETS ===================== -->
   <section class="block" id="projets">
     <div class="wrap">
-      <p class="eyebrow">// 01 — projets</p>
+      <p class="eyebrow">// 01 projets</p>
       <h2>Projets</h2>
-      <p class="lead">Un même domaine métier (la réservation de salles), traité dans trois technologies : une interface web typée, un programme système en C et une base de données relationnelle. Tout le code est public.</p>
+      <p class="lead">Un projet d'équipe pour un client, une application web typée et un site vitrine en ligne.</p>
 
       <div class="projects">
 
         <article class="card">
           <div class="card-top">
             <span class="num">01</span>
+            <span class="lang"><i style="background:#777bb4"></i>PHP</span>
+          </div>
+          <h3>Application de vote et de sondages en ligne (SAÉ 3.01)</h3>
+          <p>Application web développée en équipe de 3, pour le client du projet.</p>
+          <ul>
+            <li>Architecture client-serveur : API REST (JSON) en PHP, client web en PHP, base MariaDB ; activation du compte par code à usage unique (OTP), vote anonyme (aucun lien stocké entre votant et bulletin)</li>
+            <li>Chef de projet 3 semaines sur 8 (rotation hebdomadaire) : planification du sprint 2, répartition des tâches, échanges avec le client</li>
+            <li>Cadrage fonctionnel avec le client : arbitrages écrits sur les règles métier, livraisons par sprints</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">PHP</span>
+            <span class="tag">API REST</span>
+            <span class="tag">MariaDB</span>
+            <span class="tag">Scrum</span>
+          </div>
+          <span class="repo-link muted">Projet universitaire, IUT de Metz</span>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="num">02</span>
             <span class="lang"><i style="background:#3178c6"></i>TypeScript</span>
           </div>
           <h3>Application web de réservation de salles</h3>
           <p>Application monopage développée sans framework externe.</p>
           <ul>
-            <li>Algorithme métier de détection et de résolution des conflits de créneaux horaires</li>
+            <li>Algorithme de détection et de résolution des conflits de créneaux horaires</li>
             <li>TypeScript en mode <code>strict</code>, modèle de données entièrement décrit par interfaces</li>
             <li>Persistance locale des données côté navigateur</li>
           </ul>
           <div class="tags">
             <span class="tag">TypeScript (strict)</span>
             <span class="tag">HTML5</span>
-            <span class="tag">CSS3 natif</span>
+            <span class="tag">CSS3</span>
           </div>
           <a class="repo-link" href="https://github.com/Hamrani-Lounis/booking-typescript" target="_blank" rel="noopener">
             <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.71 1.71.75.75 0 01-1.07 1.05A2.5 2.5 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.71A2.5 2.5 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.09a.25.25 0 01.3 0l1.45 1.09a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
@@ -407,47 +432,25 @@
 
         <article class="card">
           <div class="card-top">
-            <span class="num">02</span>
-            <span class="lang"><i style="background:#a8b9cc"></i>C</span>
-          </div>
-          <h3>Gestionnaire de réservations en console</h3>
-          <p>Application modulaire avec compilation automatisée via Makefile.</p>
-          <ul>
-            <li>Gestion rigoureuse de la mémoire dynamique (<code>malloc</code> / <code>free</code>)</li>
-            <li>Persistance des structures sur disque via fichiers binaires</li>
-            <li>Découpage en modules et compilation séparée</li>
-          </ul>
-          <div class="tags">
-            <span class="tag">C99</span>
-            <span class="tag">Makefile</span>
-            <span class="tag">Bash</span>
-          </div>
-          <a class="repo-link" href="https://github.com/Hamrani-Lounis/booking-c" target="_blank" rel="noopener">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.71 1.71.75.75 0 01-1.07 1.05A2.5 2.5 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.71A2.5 2.5 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.09a.25.25 0 01.3 0l1.45 1.09a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
-            Hamrani-Lounis/booking-c
-          </a>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
             <span class="num">03</span>
-            <span class="lang"><i style="background:#e38c00"></i>SQL</span>
+            <span class="lang"><i style="background:#38bdf8"></i>En ligne</span>
           </div>
-          <h3>Schéma relationnel et requêtes analytiques</h3>
-          <p>Conception intégrale de la base de données de réservation.</p>
+          <h3>Site vitrine de location de voitures</h3>
+          <p>Site statique en Astro et TypeScript, avec showroom 3D et simulateur de réservation.</p>
           <ul>
-            <li>Clés primaires / étrangères, contraintes d'intégrité et index</li>
-            <li>10 requêtes analytiques : taux d'occupation, détection de disponibilité</li>
-            <li>Jointures multi-tables et agrégations</li>
+            <li>Intégration responsive mobile-first avec Tailwind CSS, du smartphone à l'écran large</li>
+            <li>Showroom 3D des véhicules (Three.js) et simulateur de réservation : calcul du tarif, contrôle du permis, lien WhatsApp prérempli</li>
+            <li>Hébergement sur Cloudflare Workers, mise en ligne avec wrangler</li>
           </ul>
           <div class="tags">
-            <span class="tag">MySQL</span>
-            <span class="tag">MCD / MLD</span>
-            <span class="tag">Modélisation relationnelle</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Astro</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Cloudflare</span>
           </div>
-          <a class="repo-link" href="https://github.com/Hamrani-Lounis/booking-mysql" target="_blank" rel="noopener">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.71 1.71.75.75 0 01-1.07 1.05A2.5 2.5 0 012 11.5v-9zm10.5-1h-8a1 1 0 00-1 1v6.71A2.5 2.5 0 014.5 9h8V1.5zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.09a.25.25 0 01.3 0l1.45 1.09a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></svg>
-            Hamrani-Lounis/booking-mysql
+          <a class="repo-link" href="https://r-location-54.lounis-hamrani1.workers.dev" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 100 16A8 8 0 008 0zm5.9 7.25h-2.66a12.3 12.3 0 00-.9-4.3 6.52 6.52 0 013.56 4.3zM8 1.53c.6.8 1.55 2.5 1.73 5.72H6.27C6.45 4.03 7.4 2.33 8 1.53zM5.66 2.95a12.3 12.3 0 00-.9 4.3H2.1a6.52 6.52 0 013.56-4.3zM2.1 8.75h2.66c.08 1.6.39 3.06.9 4.3a6.52 6.52 0 01-3.56-4.3zM8 14.47c-.6-.8-1.55-2.5-1.73-5.72h3.46c-.18 3.22-1.13 4.92-1.73 5.72zm2.34-1.42c.51-1.24.82-2.7.9-4.3h2.66a6.52 6.52 0 01-3.56 4.3z"/></svg>
+            Voir le site en ligne
           </a>
         </article>
 
@@ -458,9 +461,9 @@
   <!-- ===================== COMPÉTENCES ===================== -->
   <section class="block alt" id="competences">
     <div class="wrap">
-      <p class="eyebrow">// 02 — compétences</p>
+      <p class="eyebrow">// 02 compétences</p>
       <h2>Compétences techniques</h2>
-      <p class="lead">Les outils que j'utilise réellement en cours et sur mes projets.</p>
+      <p class="lead">Ce que j'utilise en cours et sur mes projets, et ce que j'apprends en ce moment.</p>
 
       <div class="skills">
         <div class="skill-group">
@@ -468,36 +471,40 @@
           <div class="tags">
             <span class="tag">TypeScript</span>
             <span class="tag">JavaScript</span>
+            <span class="tag">PHP</span>
             <span class="tag">C (C99)</span>
-            <span class="tag">SQL (MySQL)</span>
-            <span class="tag">Bash</span>
+            <span class="tag">SQL</span>
             <span class="tag">HTML5 / CSS3</span>
           </div>
         </div>
         <div class="skill-group">
-          <h3>Conception &amp; Architecture</h3>
+          <h3>Frameworks</h3>
+          <div class="tags">
+            <span class="tag">Tailwind CSS</span>
+          </div>
+          <h3 class="sub-h">En cours d'apprentissage</h3>
+          <div class="tags">
+            <span class="tag learning">Angular</span>
+            <span class="tag learning">C# (.NET)</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Conception &amp; Données</h3>
           <div class="tags">
             <span class="tag">UML</span>
             <span class="tag">MCD / MLD</span>
-            <span class="tag">MVC</span>
             <span class="tag">POO</span>
+            <span class="tag">MVC</span>
           </div>
         </div>
         <div class="skill-group">
-          <h3>Systèmes &amp; Outils</h3>
+          <h3>Outils &amp; Méthodes</h3>
           <div class="tags">
-            <span class="tag">Linux (Debian, shell)</span>
             <span class="tag">Git / GitHub</span>
+            <span class="tag">Linux</span>
             <span class="tag">VS Code</span>
-            <span class="tag">Makefile</span>
-            <span class="tag">Docker (notions)</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>Méthodologies</h3>
-          <div class="tags">
-            <span class="tag">Agile / Scrum (SAÉ)</span>
-            <span class="tag">Git Flow</span>
+            <span class="tag">Cloudflare</span>
+            <span class="tag">Scrum</span>
           </div>
         </div>
       </div>
@@ -507,7 +514,7 @@
   <!-- ===================== PARCOURS ===================== -->
   <section class="block" id="parcours">
     <div class="wrap">
-      <p class="eyebrow">// 03 — parcours</p>
+      <p class="eyebrow">// 03 parcours</p>
       <h2>Parcours &amp; Formation</h2>
       <p class="lead">Formation universitaire en trois ans, centrée sur la conception et le développement d'applications.</p>
 
@@ -515,7 +522,7 @@
         <li>
           <span class="period">2025 – 2028</span>
           <div>
-            <h3>BUT Informatique — Parcours RACD</h3>
+            <h3>BUT Informatique · Parcours RACD</h3>
             <p class="place">IUT de Metz, Université de Lorraine</p>
             <p class="detail">Réalisation d'applications : conception et développement. Programmation orientée objet en TypeScript, algorithmique, bases de données, réseaux, SAÉ de gestion de projet.</p>
           </div>
@@ -535,7 +542,7 @@
   <!-- ===================== CONTACT ===================== -->
   <section class="block alt" id="contact">
     <div class="wrap">
-      <p class="eyebrow">// 04 — contact</p>
+      <p class="eyebrow">// 04 contact</p>
       <h2>Contact</h2>
       <p class="lead">Disponible du 12 avril au 4 juin 2027 pour un stage conventionné en développement logiciel ou web. Le plus simple pour me joindre : un message sur LinkedIn.</p>
 
